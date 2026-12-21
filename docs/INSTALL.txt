@@ -1,0 +1,32 @@
+庐山 · 寸景 0.3　云中铁道
+Minecraft Java 1.21.4  /  单人试验版  /  适用 Java 21
+
+第一次安装
+将完整的 .mrpack 文件直接拖入新版 HMCL 主窗口，选择安装整合包。也可在下载页选择安装本地整合包。不要解压。使用新的、独立的版本目录，按提示联网下载游戏、Fabric Loader、Fabric API 和 MTR。请勿覆盖原存档或把旧模组放进这个实例。确认 HMCL 选择 64 位 Java 21。若电脑有足够内存，建议为实例分配 6 GiB，视距从 5 区块开始。
+
+进入山城
+启动后点「单人游戏」，选择「庐山 · 寸景　云中铁道」。本地图通过数据包扩展世界高度，出现实验性设置提示时，建议保留备份再继续。第一次加载山体可能短暂卡顿。若提示缺少注册表、载入数据包失败，请先退出检查依赖，不要用安全模式强行保存。
+
+按 T 打开聊天栏，输入以下任一指令。
+/function lushan:tour          36 个游览落点
+/function lushan:trains        选择站台与行车方向
+/function lushan:guide         补领游览手记
+/function lushan_quarters:tools   补领微格编辑工具
+
+第一次乘车
+选 R0 的「牯岭街 · 去花荫巷」，站在台缘以内等候，车门打开后走进车厢，向内走到站稳。下车后，重新打开站台菜单，可换 W1 去听泉北、如琴湖南岸和花径东，或乘 C2 去索道上站。候车菜单只负责把你送到相应站台。R0 约 4 分钟一班，C2 约 9 分钟，W1 约 14 至 15 分钟。请勿在行车过程中传送。
+
+本实例 Lushan 文件夹里的 Rail-Guide.html 是离线乘车指南，可用浏览器打开。它包含三线各站的方向、指令、换乘和照片。地图归属及数据来源见同目录 CREDITS.txt。
+
+存档保护
+游戏读写目录下的 saves/Lushan-Rail、config/lushan/terrain.lq、mods 和存档内部的 datapacks、mtr 要配套保留。备份或迁移时先退出游戏，再备份完整实例。进度不会同步回原来的 4∶1 主档。已有进度后请勿重新导入到同一个实例。
+
+已知限制
+本包采用寸景 0.3.0-alpha.1 和 MTR 4.1.0-beta.2，适合独立单人体验。已验证多个区间的登车与行车，C2 一次同区间复测通过内部登记核验。W1 仍有到站抖动与乘客登记问题，固定座位、多人同步和长时间稳定性尚未验证。地形较密的区域可能掉帧。请勿在此实例移除寸景或 MTR。
+
+版本信息
+Minecraft 1.21.4
+Fabric Loader 0.20.1
+Fabric API 0.119.4+1.21.4　https://modrinth.com/mod/fabric-api/version/p96k10UR
+Minecraft Transit Railway 4.1.0-beta.2　https://modrinth.com/mod/minecraft-transit-railway/version/XCtvQnaw
+庐山 · 寸景 0.3.0-alpha.1+1.21.4

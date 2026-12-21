@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"lushan4","version":"1.4.0","name":"Lushan 4:1 • 庐山山路与地形扩展","description":"Generate missing chunks of the Lushan4 save at four blocks per metre in both elevation zones.","environment":"*","mixins":["lushan4.mixins.json"],"depends":{"fabricloader":">=0.16.10","minecraft":"1.21.4","java":">=21"}}

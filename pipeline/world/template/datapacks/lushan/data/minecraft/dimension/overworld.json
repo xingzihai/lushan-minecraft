@@ -1,0 +1,1 @@
+{"type":"lushan:metres","generator":{"type":"minecraft:flat","settings":{"biome":"minecraft:forest","layers":[{"block":"minecraft:bedrock","height":1},{"block":"minecraft:obsidian","height":1},{"block":"minecraft:lapis_block","height":1}],"structure_overrides":[],"lakes":false,"features":false}}}

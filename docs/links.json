@@ -1,0 +1,150 @@
+{
+  "tracks": {
+    "R0": {
+      "samples": 3436,
+      "axisClashOver1mm": 0,
+      "emptyBed": 0,
+      "maxRiseMm": 0.0,
+      "maxGapM": 0.0
+    },
+    "C2": {
+      "samples": 4388,
+      "axisClashOver1mm": 0,
+      "emptyBed": 0,
+      "maxRiseMm": 0.208,
+      "maxGapM": 0.54041
+    },
+    "W1": {
+      "samples": 2983,
+      "axisClashOver1mm": 0,
+      "emptyBed": 0,
+      "maxRiseMm": 0.62478,
+      "maxGapM": 0.6251
+    }
+  },
+  "bridge_components": [
+    [
+      36442,
+      150
+    ]
+  ],
+  "walks": {
+    "A-R0": {
+      "start": [
+        149,
+        1101,
+        -4622
+      ],
+      "end": [
+        162,
+        1073,
+        -4619
+      ],
+      "pathSteps": 45
+    },
+    "A-C2": {
+      "start": [
+        149,
+        1101,
+        -4622
+      ],
+      "end": [
+        162,
+        1061,
+        -4615
+      ],
+      "pathSteps": 57
+    },
+    "B-R0": {
+      "start": [
+        30,
+        1089,
+        -4647
+      ],
+      "end": [
+        31,
+        1073,
+        -4657
+      ],
+      "pathSteps": 56
+    },
+    "B-C2": {
+      "start": [
+        30,
+        1089,
+        -4647
+      ],
+      "end": [
+        30,
+        1061,
+        -4639
+      ],
+      "pathSteps": 35
+    },
+    "B-W1": {
+      "start": [
+        30,
+        1089,
+        -4647
+      ],
+      "end": [
+        27,
+        1113,
+        -4663
+      ],
+      "pathSteps": 43
+    },
+    "Cable-C2": {
+      "start": [
+        -364,
+        1132,
+        -5061
+      ],
+      "end": [
+        -367,
+        1069,
+        -5043
+      ],
+      "pathSteps": 83
+    },
+    "Tingquan-W1": {
+      "start": [
+        -417,
+        1046,
+        -4413
+      ],
+      "end": [
+        -416,
+        1088,
+        -4409
+      ],
+      "pathSteps": 46
+    },
+    "Ruqin-W1": {
+      "start": [
+        -945,
+        1022,
+        -4128
+      ],
+      "end": [
+        -951,
+        1054,
+        -4122
+      ],
+      "pathSteps": 43
+    },
+    "Huajing-W1": {
+      "start": [
+        -1138,
+        1024,
+        -4088
+      ],
+      "end": [
+        -1143,
+        1046,
+        -4090
+      ],
+      "pathSteps": 28
+    }
+  }
+}

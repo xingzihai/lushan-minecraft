@@ -1,0 +1,52 @@
+{
+  "R0": {
+    "cells": 50830,
+    "mixed": 23,
+    "rawQuarterMaterials": {
+      "stone": 3249732,
+      "air": 2820,
+      "dirt": 301,
+      "grass_block": 214,
+      "moss_block": 13,
+      "tuff": 20,
+      "andesite": 16,
+      "smooth_basalt": 4
+    },
+    "protectConflicts": 0,
+    "sourceStateDigest": "32de6fbc6fd68c1f49373d02f3e236b1d49fe933b6c9f685abbd3971e4792b04"
+  },
+  "C2": {
+    "cells": 156882,
+    "mixed": 8,
+    "rawQuarterMaterials": {
+      "stone": 10038605,
+      "grass_block": 56,
+      "air": 1651,
+      "dirt": 120,
+      "moss_block": 1,
+      "andesite": 15
+    },
+    "protectConflicts": 0,
+    "sourceStateDigest": "1cf9a0c472ee51b0426b4117c414b827c639875da332fe498b74deb376f40949"
+  },
+  "W1": {
+    "cells": 38707,
+    "mixed": 156,
+    "rawQuarterMaterials": {
+      "air": 2472589,
+      "grass_block": 1638,
+      "dirt": 2473,
+      "podzol": 63,
+      "andesite": 262,
+      "tuff": 20,
+      "smooth_basalt": 68,
+      "stone": 7,
+      "rooted_dirt": 3,
+      "gravel": 3,
+      "moss_block": 121,
+      "calcite": 1
+    },
+    "protectConflicts": 0,
+    "sourceStateDigest": "e40f9221eed375f1a928c4c1c6f7e9aa274ddf71b1d6ab7121bbdb3945e618a1"
+  }
+}

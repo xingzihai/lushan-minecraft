@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "0.3.0-alpha.1-rail.1",
+  "name": "庐山 · 寸景 云中铁道",
+  "summary": "单人试验版 · Java 21 · 含庐山全图、可编辑微格及 R0、C2、W1 三线。进入单人游戏，选择云中铁道。",
+  "files": [
+    {
+      "path": "mods/fabric-api-0.119.4+1.21.4.jar",
+      "hashes": {
+        "sha512": "16b679f6a42549ca3b6bc147de710b2c8ba2d5e4661ed88df22782c05a4a5f6c1163d7b13867687ed91acde0fdfe5a5037d05662431c946865b58396284e7ee7",
+        "sha1": "1c7871b6af04edc8b8f0dbad12606d67f6118a11"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar"
+      ],
+      "fileSize": 2149128
+    },
+    {
+      "path": "mods/MTR-fabric-4.1.0-beta.2+1.21.4.jar",
+      "hashes": {
+        "sha512": "cd2f7c35f0cc0c4632cb11d2644fba2a8a4f5fad79505131683ce171e680309ba73a78e30c6e1de0687b6534dcc60d1220676922a5ff65812d6d0770d0b939f1",
+        "sha1": "2a39b7f8ae9b78b651df9c62b436dd8cbc344ecf"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/XKPAmI6u/versions/XCtvQnaw/MTR-fabric-4.1.0-beta.2%2B1.21.4.jar"
+      ],
+      "fileSize": 111617218
+    }
+  ],
+  "dependencies": {
+    "minecraft": "1.21.4",
+    "fabric-loader": "0.20.1"
+  }
+}

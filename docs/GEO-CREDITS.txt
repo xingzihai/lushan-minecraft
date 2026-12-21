@@ -1,0 +1,16 @@
+地理数据与署名
+地形基于 Copernicus DEM GLO-30，使用 N29 E115、N29 E116 两幅高程栅格。
+Modified Copernicus DEM data. © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.
+https://registry.opendata.aws/copernicus-dem/
+
+地表分类基于 ESA WorldCover 2021 v200 的 N27 E114 栅格，已裁剪并转换为方块地表。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0.
+https://esa-worldcover.org/en/data-access
+https://creativecommons.org/licenses/by/4.0/
+
+地名、建筑轮廓、道路、步道、水域及索道的参考数据来自 © OpenStreetMap contributors。江西省数据由 Geofabrik 提供，已裁剪和简化。OSM 派生地理数据按 ODbL 1.0 共享。
+https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/asia/china/jiangxi/
+https://opendatacommons.org/licenses/odbl/1-0/
+
+本项目为非官方创作，与 Mojang 或 Microsoft 无关联。存档不包含游戏程序或官方材质包。

@@ -1,0 +1,640 @@
+{
+  "scope": "full",
+  "comparison": "Atlas",
+  "points": {
+    "town": {
+      "name": "牯岭街",
+      "position": [
+        155.875,
+        1100.5,
+        -4604.125,
+        -98,
+        -6
+      ],
+      "coverage": 1.0,
+      "support": [
+        23
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "post": {
+      "name": "茶庄门前",
+      "position": [
+        161.125,
+        1100.75,
+        -4612.625,
+        180,
+        -5
+      ],
+      "coverage": 1.0,
+      "support": [
+        20,
+        24
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "mail": {
+      "name": "庐山邮局",
+      "position": [
+        167.625,
+        1100.75,
+        -4599.625,
+        -5,
+        -5
+      ],
+      "coverage": 1.0,
+      "support": [
+        20,
+        24
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "books": {
+      "name": "新华书店",
+      "position": [
+        335.375,
+        1103,
+        -4584.625,
+        -5,
+        -5
+      ],
+      "coverage": 1.0,
+      "support": [
+        24
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "meilu": {
+      "name": "美庐别墅",
+      "position": [
+        367.875,
+        1065.25,
+        -4117.875,
+        -107,
+        -10
+      ],
+      "coverage": 1.0,
+      "support": [
+        16,
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "hall": {
+      "name": "庐山会议旧址",
+      "position": [
+        -246.625,
+        997.75,
+        -3503.125,
+        135,
+        -17
+      ],
+      "coverage": 1.0,
+      "support": [
+        16
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "lane1": {
+      "name": "花荫巷",
+      "position": [
+        36.125,
+        1089.5,
+        -4670.125,
+        55,
+        -5
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "lane2": {
+      "name": "杉影坡",
+      "position": [
+        -278.375,
+        1047.0,
+        -4455.375,
+        53,
+        -5
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "lane3": {
+      "name": "听泉桥",
+      "position": [
+        -387.875,
+        1036.0,
+        -4358.375,
+        80,
+        -4
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "lane4": {
+      "name": "临湖栈道",
+      "position": [
+        -742.875,
+        1018.5,
+        -4235.875,
+        85,
+        -2
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "lake": {
+      "name": "如琴湖",
+      "position": [
+        -922.125,
+        1019.5,
+        -4187.875,
+        114,
+        -10
+      ],
+      "coverage": 1.0,
+      "support": [
+        63,
+        89
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "garden": {
+      "name": "花径",
+      "position": [
+        -1175.125,
+        1020.5,
+        -4094.125,
+        180,
+        -8
+      ],
+      "coverage": 1.0,
+      "support": [
+        22,
+        24,
+        61
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "tea": {
+      "name": "岛上茶席",
+      "position": [
+        -960.625,
+        1018.25,
+        -4199.625,
+        118,
+        3
+      ],
+      "coverage": 1.0,
+      "support": [
+        24,
+        61
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "cable": {
+      "name": "庐山索道上站",
+      "position": [
+        -393.375,
+        1123.75,
+        -5031.125,
+        138,
+        -11
+      ],
+      "coverage": 1.0,
+      "support": [
+        61
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "wangjiang": {
+      "name": "望江亭",
+      "position": [
+        951.625,
+        1021.75,
+        -5516.375,
+        154,
+        36
+      ],
+      "coverage": 1.0,
+      "support": [
+        20,
+        72
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "tianchi": {
+      "name": "小天池",
+      "position": [
+        1382.375,
+        1172.25,
+        -6015.125,
+        -167,
+        -6
+      ],
+      "coverage": 1.0,
+      "support": [
+        20,
+        22,
+        72
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "sunrise": {
+      "name": "含鄱口",
+      "position": [
+        590.625,
+        1126.25,
+        -1806.375,
+        172,
+        -17
+      ],
+      "coverage": 1.0,
+      "support": [
+        5,
+        20,
+        22,
+        72
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "four": {
+      "name": "五老峰 · 四峰",
+      "position": [
+        3775.375,
+        1353.5,
+        -2092.875,
+        -156,
+        -14
+      ],
+      "coverage": 1.0,
+      "support": [
+        5,
+        20,
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "wulao": {
+      "name": "五老峰 · 五峰",
+      "position": [
+        4176.375,
+        1360.75,
+        -2358.875,
+        -58,
+        10
+      ],
+      "coverage": 1.0,
+      "support": [
+        1,
+        7
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "summit": {
+      "name": "汉阳峰",
+      "position": [
+        -1897.875,
+        1472.5,
+        3237.125,
+        156,
+        -13
+      ],
+      "coverage": 1.0,
+      "support": [
+        46
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "valley": {
+      "name": "锦绣谷",
+      "position": [
+        -1171.125,
+        969.25,
+        -4382.375,
+        179,
+        3
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "cave": {
+      "name": "仙人洞",
+      "position": [
+        -1604.875,
+        955.5,
+        -3947.375,
+        -90,
+        -24
+      ],
+      "coverage": 1.0,
+      "support": [
+        20
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "cliff": {
+      "name": "龙首崖",
+      "position": [
+        -2356.875,
+        886.25,
+        -3380.125,
+        108,
+        -4
+      ],
+      "coverage": 1.0,
+      "support": [
+        20
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "bridge": {
+      "name": "石门涧悬索桥",
+      "position": [
+        -2683.625,
+        654.25,
+        -2960.125,
+        -24,
+        3
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "trees": {
+      "name": "三宝树",
+      "position": [
+        -1192.125,
+        910.25,
+        -2513.625,
+        180,
+        -24
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "lulin": {
+      "name": "芦林湖",
+      "position": [
+        -662.375,
+        988.5,
+        -2592.125,
+        32,
+        -4
+      ],
+      "coverage": 1.0,
+      "support": [
+        24
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "falls": {
+      "name": "三叠泉",
+      "position": [
+        5140.375,
+        732.25,
+        -4015.875,
+        67,
+        -10
+      ],
+      "coverage": 1.0,
+      "support": [
+        22,
+        24
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "rill": {
+      "name": "石隙听泉",
+      "position": [
+        5189.375,
+        769.5,
+        -4009.125,
+        107,
+        1
+      ],
+      "coverage": 1.0,
+      "support": [
+        5,
+        20
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "dakou": {
+      "name": "大口瀑布",
+      "position": [
+        1379.625,
+        938.0,
+        -1537.625,
+        162,
+        14
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "academy": {
+      "name": "白鹿洞书院",
+      "position": [
+        5957.125,
+        110.75,
+        1241.375,
+        180,
+        -5
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "moon": {
+      "name": "书院西廊",
+      "position": [
+        5933.625,
+        110.75,
+        1196.125,
+        -90,
+        -5
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "donglin": {
+      "name": "东林寺",
+      "position": [
+        -2959.375,
+        116.75,
+        -7912.375,
+        166,
+        -15
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "pagoda": {
+      "name": "西林寺塔",
+      "position": [
+        -3405.125,
+        105.75,
+        -7907.875,
+        180,
+        -22
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "xiufeng": {
+      "name": "秀峰寺",
+      "position": [
+        627.375,
+        84.5,
+        6318.125,
+        180,
+        -15
+      ],
+      "coverage": 1.0,
+      "support": [
+        22
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "home": {
+      "name": "茶庄街口",
+      "position": [
+        161.125,
+        1100.5,
+        -4607.875,
+        180,
+        -13
+      ],
+      "coverage": 1.0,
+      "support": [
+        23
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    },
+    "sample": {
+      "name": "花荫巷草地",
+      "position": [
+        32.5,
+        1088.25,
+        -4645.5,
+        180,
+        10
+      ],
+      "coverage": 1.0,
+      "support": [
+        11
+      ],
+      "obstructions": [],
+      "water": false,
+      "sight": 6
+    }
+  },
+  "functions": 54,
+  "book_pages": 12,
+  "checked_metres": 671,
+  "bookmarks": 36
+}
